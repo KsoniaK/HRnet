@@ -5,11 +5,13 @@ import EmployeeList from "./pages/EmployeeList";
 import Header from "./layouts/Header";
 import "./assets/style/index.css";
 
-function App() {
-  // const basename = import.meta.env.PROD ? "/HRnet/" : "/";
+// function Test() {
+//   return <h1>TEST OK</h1>;
+// }
 
+function App() {
   return (
-    <Router basename={import.meta.env.DEV ? "/" : "/HRnet"}>
+    <Router>
       <Header/>
         <Routes>
           <Route path="/" element={<CreateEmployee />} />
@@ -20,3 +22,17 @@ function App() {
 }
 
 export default App;
+
+// function App() {
+//   return (
+//     <Router basename={import.meta.env.DEV ? "/" : "/HRnet"}>
+//       <Routes>
+//         <Route path="/" element={<Test />} />
+//       </Routes>
+//     </Router>
+//   );
+// }
+
+// export default App;
+
+
